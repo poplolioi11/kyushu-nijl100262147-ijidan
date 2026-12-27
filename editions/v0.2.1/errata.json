@@ -1,0 +1,100 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24402222",
+  "base_archive_sha256": "4e385584eab1991fd99a40d8ee2a28cb37d9c13cbb4841cb69922231c58ad212",
+  "concept_doi": "10.5281/zenodo.24401312",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f12-r-c05",
+      "json_path": "pages[11].sides[0].columns[4].text",
+      "start": 7,
+      "end": 8,
+      "before": "絕",
+      "after": "絶",
+      "result_unit": "f12-r-c05",
+      "result_json_path": "pages[11].sides[0].columns[4].text",
+      "result_start": 7,
+      "result_end": 8,
+      "candidate": "絶",
+      "decision": "採改",
+      "reason": "左糸，右上斜折連接巴形，依色旁字形記「絶」。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100262147/v4/KYUS/KYUS-00102/KYUS-00102-00012.tif/full/full/0/default.jpg",
+      "image_sha256": "3dd9905a0074c060c9ebd7dd7007022e5deaa7e8f4fc6f4e1ef65db65f3b37b5",
+      "base_image_sha256": "77b1faa116be4cc8b5928e098664906dc9411f410ae5c1094356a77924d4d585",
+      "image_size": [
+        6048,
+        4032
+      ],
+      "bbox": [
+        3989,
+        974,
+        4155,
+        3503
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f12-r-c05",
+      "json_path": "pages[11].sides[0].columns[4].text",
+      "start": 16,
+      "end": 17,
+      "before": "尙",
+      "after": "尚",
+      "result_unit": "f12-r-c05",
+      "result_json_path": "pages[11].sides[0].columns[4].text",
+      "result_start": 16,
+      "result_end": 17,
+      "candidate": "尚",
+      "decision": "採改",
+      "reason": "「可」上字頂部中豎突出，左右點筆分落兩側，取「尚」。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100262147/v4/KYUS/KYUS-00102/KYUS-00102-00012.tif/full/full/0/default.jpg",
+      "image_sha256": "3dd9905a0074c060c9ebd7dd7007022e5deaa7e8f4fc6f4e1ef65db65f3b37b5",
+      "base_image_sha256": "77b1faa116be4cc8b5928e098664906dc9411f410ae5c1094356a77924d4d585",
+      "image_size": [
+        6048,
+        4032
+      ],
+      "bbox": [
+        3989,
+        974,
+        4155,
+        3503
+      ]
+    },
+    {
+      "id": "E03",
+      "unit": "f12-r-c10",
+      "json_path": "pages[11].sides[0].columns[9].text",
+      "start": 7,
+      "end": 8,
+      "before": "產",
+      "after": "産",
+      "result_unit": "f12-r-c10",
+      "result_json_path": "pages[11].sides[0].columns[9].text",
+      "result_start": 7,
+      "result_end": 8,
+      "candidate": "産",
+      "decision": "採改",
+      "reason": "「戶」上字立下接厂、生，未見交叉的文形，依印形記「産」。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100262147/v4/KYUS/KYUS-00102/KYUS-00102-00012.tif/full/full/0/default.jpg",
+      "image_sha256": "3dd9905a0074c060c9ebd7dd7007022e5deaa7e8f4fc6f4e1ef65db65f3b37b5",
+      "base_image_sha256": "77b1faa116be4cc8b5928e098664906dc9411f410ae5c1094356a77924d4d585",
+      "image_size": [
+        6048,
+        4032
+      ],
+      "bbox": [
+        3158,
+        974,
+        3324,
+        3503
+      ]
+    }
+  ],
+  "retained": []
+}

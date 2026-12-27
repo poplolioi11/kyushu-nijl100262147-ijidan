@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "version": "0.2.1",
+  "units": 259,
+  "edited_codepoints": 3,
+  "relocations": 0,
+  "uncertainty_entries": 76,
+  "index_alignment": 0,
+  "retained_positions": 0,
+  "scope": "File and change consistency only. Human review and accuracy measurement have not been performed.",
+  "checks": [
+    "Pinned upstream archive and declared changes",
+    "Complete TXT, primary JSON and TEI text correspondence",
+    "Version metadata, notes and current uncertainty positions",
+    "TEI P5 Relax NG and unique XML identifiers",
+    "CFF 1.2.0 schema and full subject list",
+    "Source terms and earlier decisions retained"
+  ],
+  "schemas": {
+    "https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48",
+    "https://citation-file-format.github.io/1.2.0/schema.json": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b"
+  },
+  "format_sha256": {
+    "transcription.json": "4d3b923650d30133721a8b7bc07518f7d7989d499a97d01ad4e8e9d1286add35",
+    "transcription.txt": "d64fd5fd1aa631e165bd1ba2d353e557207ff71604dbeded54b12e0da428b43c",
+    "transcription.tei.xml": "48875dd3a7c747c65be3bc171ab9a5310a454decf837fa27dc4399cea52ec58f",
+    "errata.json": "b67172d8deffa6997b7fc3bf40f87c442bdec8eca996c371f09e7bd7741bb529",
+    "CITATION.cff": "d171219c1de381dd3c001a2b47127a8b0bcac9743804e0b8a630a2347814fd74"
+  }
+}
